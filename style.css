@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: start;
+    background-color: #47667b;
+    color: white;
+    height: 10rem;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+}
+
+h1{
+    margin-top: 1rem;
+    margin-left: 1rem;
+}
+
+h2{
+    margin-top: 1rem;
+    margin-left: 1rem;
+}
+
+body{
+    background-color: #6d8b89;
+}
+
+#contaner{
+    display: flex;
+    justify-content: center;
+}
+
+#caixa{
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    border: 1px black solid;
+    height: 30rem;
+    width: 50%;
+    background-color: #eeeeea;
+}
